@@ -115,6 +115,4 @@ My passion lies in creating scalable iOS solutions that combine clean architectu
 - ✉️ Email: [waqarali462@gmail.com](mailto:waqarali462@gmail.com)  
 - 📍 Lahore, Pakistan  
 
----
 
-⭐️ *“Great apps aren’t built — they’re crafted, tested, and refined.”*
